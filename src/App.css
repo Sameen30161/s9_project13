@@ -1,107 +1,125 @@
-/* Reset */
-* {
+/* 🌿 Forest Background */
+body {
   margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5f2d);
+  color: #e8f5e9;
 }
 
-/* 🎥 Background Video */
-.bg-video {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -1;
-}
-
-/* Main Content */
-.content {
+/* Container */
+.container {
   padding: 40px;
-  min-height: 100vh;
-  backdrop-filter: blur(8px);
-  background: rgba(0, 0, 0, 0.6);
-  color: white;
-}
-
-/* Heading */
-h2 {
   text-align: center;
-  margin-bottom: 30px;
-  font-size: 28px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  background: linear-gradient(90deg, #00f5a0, #00d9f5);
- 
-  -webkit-text-fill-color: transparent;
 }
 
-/* Table Container */
+/* 🌲 Heading */
+h2 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: #a5d6a7;
+  text-shadow: 0 0 10px #1b5e20, 0 0 20px #2e7d32;
+  margin-bottom: 30px;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(46, 125, 50, 0.5);
+}
+
+/* Table */
 table {
   width: 100%;
   border-collapse: collapse;
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(10px);
-  border-radius: 15px;
+  background: rgba(20, 40, 20, 0.95);
+  border: 2px solid #2e7d32;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-/* Table Head */
+/* 🌿 Table Header */
 thead {
-  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+  background: linear-gradient(90deg, #1b5e20, #2e7d32, #66bb6a);
 }
 
-thead th {
+th {
   padding: 14px;
-  font-size: 14px;
   text-transform: uppercase;
+  font-size: 0.85rem;
   letter-spacing: 1px;
-  color: #000;
+  color: #f1f8e9;
 }
 
-/* Table Body */
-tbody td {
+/* Table Cells */
+td {
   padding: 12px;
-  text-align: center;
-  font-size: 14px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(102, 187, 106, 0.2);
+  font-size: 0.9rem;
 }
 
-/* Hover Row Effect */
+/* 🌲 Row Hover */
 tbody tr {
   transition: all 0.3s ease;
 }
 
 tbody tr:hover {
-  background: rgba(0, 245, 160, 0.15);
+  background: rgba(102, 187, 106, 0.1);
   transform: scale(1.01);
+  box-shadow: 0 0 15px rgba(76, 175, 80, 0.6);
 }
 
-/* Image Styling */
-tbody img {
-  border-radius: 8px;
+/* 🌿 Profile Image */
+.table-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 3px solid #66bb6a;
+  box-shadow: 0 0 10px #2e7d32;
   transition: 0.3s ease;
+  cursor: pointer;
 }
 
-tbody img:hover {
-  transform: scale(1.2);
-  box-shadow: 0 4px 15px rgba(0, 245, 160, 0.5);
+.table-img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px #81c784;
 }
 
-/* Scrollbar Styling */
+/* 🌲 Role Badge */
+.role {
+  padding: 6px 12px;
+  border-radius: 25px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Role Variations */
+.role.admin {
+  background: linear-gradient(45deg, #1b5e20, #2e7d32);
+  color: #fff;
+  box-shadow: 0 0 10px #2e7d32;
+}
+
+.role.moderator {
+  background: linear-gradient(45deg, #33691e, #558b2f);
+  color: #fff;
+  box-shadow: 0 0 10px #558b2f;
+}
+
+.role.user {
+  background: linear-gradient(45deg, #2e7d32, #66bb6a);
+  color: #fff;
+  box-shadow: 0 0 10px #66bb6a;
+}
+
+/* 🌿 Scrollbar */
 ::-webkit-scrollbar {
   height: 8px;
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.1);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+  background: linear-gradient(#1b5e20, #66bb6a);
   border-radius: 10px;
 }
